@@ -1,5 +1,5 @@
 
- Diwali Sales Analysis
+## Diwali Sales Analysis
 
 ## Project Overview
 This project focuses on analysing Diwali sales data to understand customer purchasing behaviour and identify important sales trends.
